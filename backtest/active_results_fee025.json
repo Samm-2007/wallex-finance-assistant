@@ -1,0 +1,222 @@
+[
+ {
+  "fee": 0.0025,
+  "method": "A_scalp_meanrev",
+  "test": "T1",
+  "capital": 100,
+  "final": 91.48,
+  "ret": -8.5,
+  "edge": -14.1,
+  "trades": 65,
+  "dd": 8.7
+ },
+ {
+  "fee": 0.0025,
+  "method": "A_scalp_meanrev",
+  "test": "T2",
+  "capital": 300,
+  "final": 229.35,
+  "ret": -23.5,
+  "edge": 0.8,
+  "trades": 90,
+  "dd": 23.8
+ },
+ {
+  "fee": 0.0025,
+  "method": "A_scalp_meanrev",
+  "test": "T3",
+  "capital": 500,
+  "final": 365.44,
+  "ret": -26.9,
+  "edge": 14.8,
+  "trades": 107,
+  "dd": 27.2
+ },
+ {
+  "fee": 0.0025,
+  "method": "A_scalp_meanrev",
+  "test": "T4",
+  "capital": 1000,
+  "final": 837.0,
+  "ret": -16.3,
+  "edge": 16.9,
+  "trades": 139,
+  "dd": 16.6
+ },
+ {
+  "fee": 0.0025,
+  "method": "A_scalp_meanrev",
+  "test": "T5",
+  "capital": 120,
+  "final": 51.28,
+  "ret": -57.3,
+  "edge": -19.4,
+  "trades": 435,
+  "dd": 57.3
+ },
+ {
+  "fee": 0.0025,
+  "method": "B_hourly_trend",
+  "test": "T1",
+  "capital": 100,
+  "final": 84.56,
+  "ret": -15.4,
+  "edge": -21.0,
+  "trades": 39,
+  "dd": 19.8
+ },
+ {
+  "fee": 0.0025,
+  "method": "B_hourly_trend",
+  "test": "T2",
+  "capital": 300,
+  "final": 227.02,
+  "ret": -24.3,
+  "edge": 0.0,
+  "trades": 52,
+  "dd": 26.4
+ },
+ {
+  "fee": 0.0025,
+  "method": "B_hourly_trend",
+  "test": "T3",
+  "capital": 500,
+  "final": 365.92,
+  "ret": -26.8,
+  "edge": 14.9,
+  "trades": 67,
+  "dd": 35.4
+ },
+ {
+  "fee": 0.0025,
+  "method": "B_hourly_trend",
+  "test": "T4",
+  "capital": 1000,
+  "final": 843.0,
+  "ret": -15.7,
+  "edge": 17.5,
+  "trades": 63,
+  "dd": 21.3
+ },
+ {
+  "fee": 0.0025,
+  "method": "B_hourly_trend",
+  "test": "T5",
+  "capital": 120,
+  "final": 65.36,
+  "ret": -45.5,
+  "edge": -7.6,
+  "trades": 203,
+  "dd": 48.2
+ },
+ {
+  "fee": 0.0025,
+  "method": "C_bollinger_swing",
+  "test": "T1",
+  "capital": 100,
+  "final": 105.19,
+  "ret": 5.2,
+  "edge": -0.4,
+  "trades": 15,
+  "dd": 3.8
+ },
+ {
+  "fee": 0.0025,
+  "method": "C_bollinger_swing",
+  "test": "T2",
+  "capital": 300,
+  "final": 242.85,
+  "ret": -19.1,
+  "edge": 5.2,
+  "trades": 41,
+  "dd": 21.6
+ },
+ {
+  "fee": 0.0025,
+  "method": "C_bollinger_swing",
+  "test": "T3",
+  "capital": 500,
+  "final": 322.15,
+  "ret": -35.6,
+  "edge": 6.1,
+  "trades": 63,
+  "dd": 36.3
+ },
+ {
+  "fee": 0.0025,
+  "method": "C_bollinger_swing",
+  "test": "T4",
+  "capital": 1000,
+  "final": 667.8,
+  "ret": -33.2,
+  "edge": 0.0,
+  "trades": 64,
+  "dd": 34.8
+ },
+ {
+  "fee": 0.0025,
+  "method": "C_bollinger_swing",
+  "test": "T5",
+  "capital": 120,
+  "final": 67.6,
+  "ret": -43.7,
+  "edge": -5.8,
+  "trades": 155,
+  "dd": 47.0
+ },
+ {
+  "fee": 0.0025,
+  "method": "D_breakout_4h",
+  "test": "T1",
+  "capital": 100,
+  "final": 93.69,
+  "ret": -6.3,
+  "edge": -11.9,
+  "trades": 23,
+  "dd": 13.6
+ },
+ {
+  "fee": 0.0025,
+  "method": "D_breakout_4h",
+  "test": "T2",
+  "capital": 300,
+  "final": 260.0,
+  "ret": -13.3,
+  "edge": 11.0,
+  "trades": 42,
+  "dd": 14.8
+ },
+ {
+  "fee": 0.0025,
+  "method": "D_breakout_4h",
+  "test": "T3",
+  "capital": 500,
+  "final": 448.6,
+  "ret": -10.3,
+  "edge": 31.4,
+  "trades": 48,
+  "dd": 19.4
+ },
+ {
+  "fee": 0.0025,
+  "method": "D_breakout_4h",
+  "test": "T4",
+  "capital": 1000,
+  "final": 744.71,
+  "ret": -25.5,
+  "edge": 7.7,
+  "trades": 67,
+  "dd": 32.4
+ },
+ {
+  "fee": 0.0025,
+  "method": "D_breakout_4h",
+  "test": "T5",
+  "capital": 120,
+  "final": 60.07,
+  "ret": -49.9,
+  "edge": -12.0,
+  "trades": 185,
+  "dd": 53.1
+ }
+]

@@ -1,0 +1,252 @@
+[
+ {
+  "method": "E1_lump_sum",
+  "test": "T1",
+  "start": "2025-08-05",
+  "end": "2025-11-05",
+  "capital": 10000000.0,
+  "final": 11591032,
+  "ret": 15.9,
+  "trades": 1
+ },
+ {
+  "method": "E1_lump_sum",
+  "test": "T2",
+  "start": "2025-09-03",
+  "end": "2026-01-31",
+  "capital": 30000000.0,
+  "final": 47647995,
+  "ret": 58.8,
+  "trades": 1
+ },
+ {
+  "method": "E1_lump_sum",
+  "test": "T3",
+  "start": "2025-10-01",
+  "end": "2026-04-01",
+  "capital": 50000000.0,
+  "final": 68836931,
+  "ret": 37.7,
+  "trades": 1
+ },
+ {
+  "method": "E1_lump_sum",
+  "test": "T4",
+  "start": "2026-01-01",
+  "end": "2026-07-01",
+  "capital": 100000000.0,
+  "final": 129292426,
+  "ret": 29.3,
+  "trades": 1
+ },
+ {
+  "method": "E1_lump_sum",
+  "test": "T5",
+  "start": "2025-08-05",
+  "end": "2026-11-16",
+  "capital": 12000000.0,
+  "final": 34613835,
+  "ret": 188.4,
+  "trades": 1
+ },
+ {
+  "method": "E2_dca_4w",
+  "test": "T1",
+  "start": "2025-08-05",
+  "end": "2025-11-05",
+  "capital": 10000000.0,
+  "final": 11524021,
+  "ret": 15.2,
+  "trades": 4
+ },
+ {
+  "method": "E2_dca_4w",
+  "test": "T2",
+  "start": "2025-09-03",
+  "end": "2026-01-31",
+  "capital": 30000000.0,
+  "final": 47643432,
+  "ret": 58.8,
+  "trades": 4
+ },
+ {
+  "method": "E2_dca_4w",
+  "test": "T3",
+  "start": "2025-10-01",
+  "end": "2026-04-01",
+  "capital": 50000000.0,
+  "final": 71050638,
+  "ret": 42.1,
+  "trades": 4
+ },
+ {
+  "method": "E2_dca_4w",
+  "test": "T4",
+  "start": "2026-01-01",
+  "end": "2026-07-01",
+  "capital": 100000000.0,
+  "final": 121679972,
+  "ret": 21.7,
+  "trades": 4
+ },
+ {
+  "method": "E2_dca_4w",
+  "test": "T5",
+  "start": "2025-08-05",
+  "end": "2026-11-16",
+  "capital": 12000000.0,
+  "final": 34413726,
+  "ret": 186.8,
+  "trades": 4
+ },
+ {
+  "method": "E3_dca_whole_period",
+  "test": "T1",
+  "start": "2025-08-05",
+  "end": "2025-11-05",
+  "capital": 10000000.0,
+  "final": 10592715,
+  "ret": 5.9,
+  "trades": 12
+ },
+ {
+  "method": "E3_dca_whole_period",
+  "test": "T2",
+  "start": "2025-09-03",
+  "end": "2026-01-31",
+  "capital": 30000000.0,
+  "final": 41257740,
+  "ret": 37.5,
+  "trades": 19
+ },
+ {
+  "method": "E3_dca_whole_period",
+  "test": "T3",
+  "start": "2025-10-01",
+  "end": "2026-04-01",
+  "capital": 50000000.0,
+  "final": 59504500,
+  "ret": 19.0,
+  "trades": 22
+ },
+ {
+  "method": "E3_dca_whole_period",
+  "test": "T4",
+  "start": "2026-01-01",
+  "end": "2026-07-01",
+  "capital": 100000000.0,
+  "final": 110213134,
+  "ret": 10.2,
+  "trades": 23
+ },
+ {
+  "method": "E3_dca_whole_period",
+  "test": "T5",
+  "start": "2025-08-05",
+  "end": "2026-11-16",
+  "capital": 12000000.0,
+  "final": 21713169,
+  "ret": 80.9,
+  "trades": 58
+ },
+ {
+  "method": "E4_half_now_half_dip",
+  "test": "T1",
+  "start": "2025-08-05",
+  "end": "2025-11-05",
+  "capital": 10000000.0,
+  "final": 11278187,
+  "ret": 12.8,
+  "trades": 2
+ },
+ {
+  "method": "E4_half_now_half_dip",
+  "test": "T2",
+  "start": "2025-09-03",
+  "end": "2026-01-31",
+  "capital": 30000000.0,
+  "final": 44811815,
+  "ret": 49.4,
+  "trades": 2
+ },
+ {
+  "method": "E4_half_now_half_dip",
+  "test": "T3",
+  "start": "2025-10-01",
+  "end": "2026-04-01",
+  "capital": 50000000.0,
+  "final": 70453343,
+  "ret": 40.9,
+  "trades": 2
+ },
+ {
+  "method": "E4_half_now_half_dip",
+  "test": "T4",
+  "start": "2026-01-01",
+  "end": "2026-07-01",
+  "capital": 100000000.0,
+  "final": 117901746,
+  "ret": 17.9,
+  "trades": 2
+ },
+ {
+  "method": "E4_half_now_half_dip",
+  "test": "T5",
+  "start": "2025-08-05",
+  "end": "2026-11-16",
+  "capital": 12000000.0,
+  "final": 33679599,
+  "ret": 180.7,
+  "trades": 2
+ },
+ {
+  "method": "E5_keep_toman",
+  "test": "T1",
+  "start": "2025-08-05",
+  "end": "2025-11-05",
+  "capital": 10000000.0,
+  "final": 10000000,
+  "ret": 0.0,
+  "trades": 0
+ },
+ {
+  "method": "E5_keep_toman",
+  "test": "T2",
+  "start": "2025-09-03",
+  "end": "2026-01-31",
+  "capital": 30000000.0,
+  "final": 30000000,
+  "ret": 0.0,
+  "trades": 0
+ },
+ {
+  "method": "E5_keep_toman",
+  "test": "T3",
+  "start": "2025-10-01",
+  "end": "2026-04-01",
+  "capital": 50000000.0,
+  "final": 50000000,
+  "ret": 0.0,
+  "trades": 0
+ },
+ {
+  "method": "E5_keep_toman",
+  "test": "T4",
+  "start": "2026-01-01",
+  "end": "2026-07-01",
+  "capital": 100000000.0,
+  "final": 100000000,
+  "ret": 0.0,
+  "trades": 0
+ },
+ {
+  "method": "E5_keep_toman",
+  "test": "T5",
+  "start": "2025-08-05",
+  "end": "2026-11-16",
+  "capital": 12000000.0,
+  "final": 12000000,
+  "ret": 0.0,
+  "trades": 0
+ }
+]

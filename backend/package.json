@@ -1,0 +1,21 @@
+{
+  "name": "wallex-backend",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --env-file=../.env --watch src/index.ts",
+    "start": "bun --env-file=../.env src/index.ts",
+    "sync": "bun --env-file=../.env src/sync-cli.ts"
+  },
+  "dependencies": {
+    "@elysiajs/cors": "^1.1.0",
+    "@prisma/client": "6",
+    "elysia": "^1.1.0",
+    "postgres": "^3.4.4",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "bun-types": "^1.4.4",
+    "prisma": "6",
+    "typescript": "^7.0.2"
+  }
+}

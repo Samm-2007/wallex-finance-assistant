@@ -1,0 +1,817 @@
+[
+ {
+  "final": 11620081.76,
+  "ret_pct": 16.2,
+  "hold_pct": 16.2,
+  "edge_pct": 0.0,
+  "trades": 0,
+  "max_dd_pct": 7.3,
+  "log": [],
+  "test": "T1",
+  "method": 1,
+  "strategy": "core60_trend40_MA200",
+  "start": "2025-08-05",
+  "end": "2025-11-05",
+  "capital": 10000000.0,
+  "days": 82,
+  "btc_start": 93199,
+  "btc_end": 108298,
+  "hold_dd": 7.3
+ },
+ {
+  "final": 11126557.23,
+  "ret_pct": 11.27,
+  "hold_pct": 16.2,
+  "edge_pct": -4.94,
+  "trades": 1,
+  "max_dd_pct": 5.4,
+  "log": [
+   [
+    "2025-08-05",
+    "SELL",
+    93199,
+    3000000.0,
+    "init: 30% reserve"
+   ]
+  ],
+  "test": "T1",
+  "method": 2,
+  "strategy": "dip_ladder_70_30",
+  "start": "2025-08-05",
+  "end": "2025-11-05",
+  "capital": 10000000.0,
+  "days": 82,
+  "btc_start": 93199,
+  "btc_end": 108298,
+  "hold_dd": 7.3
+ },
+ {
+  "final": 11114338.44,
+  "ret_pct": 11.14,
+  "hold_pct": 16.2,
+  "edge_pct": -5.06,
+  "trades": 3,
+  "max_dd_pct": 5.3,
+  "log": [
+   [
+    "2025-08-05",
+    "SELL",
+    93199,
+    3000000.0,
+    "init: 70/30"
+   ],
+   [
+    "2025-09-09",
+    "SELL",
+    98517,
+    125077.47,
+    "rebalance 70/30"
+   ],
+   [
+    "2025-10-14",
+    "SELL",
+    108814,
+    228313.39,
+    "rebalance 70/30"
+   ]
+  ],
+  "test": "T1",
+  "method": 3,
+  "strategy": "rebalance_70_30",
+  "start": "2025-08-05",
+  "end": "2025-11-05",
+  "capital": 10000000.0,
+  "days": 82,
+  "btc_start": 93199,
+  "btc_end": 108298,
+  "hold_dd": 7.3
+ },
+ {
+  "final": 11208811.32,
+  "ret_pct": 12.09,
+  "hold_pct": 16.2,
+  "edge_pct": -4.11,
+  "trades": 1,
+  "max_dd_pct": 5.7,
+  "log": [
+   [
+    "2025-08-05",
+    "SELL",
+    93199,
+    2500000.0,
+    "init: 25% reserve"
+   ]
+  ],
+  "test": "T1",
+  "method": 4,
+  "strategy": "combo_50_25_25",
+  "start": "2025-08-05",
+  "end": "2025-11-05",
+  "capital": 10000000.0,
+  "days": 82,
+  "btc_start": 93199,
+  "btc_end": 108298,
+  "hold_dd": 7.3
+ },
+ {
+  "final": 47767413.97,
+  "ret_pct": 59.22,
+  "hold_pct": 59.22,
+  "edge_pct": 0.0,
+  "trades": 0,
+  "max_dd_pct": 7.3,
+  "log": [],
+  "test": "T2",
+  "method": 1,
+  "strategy": "core60_trend40_MA200",
+  "start": "2025-09-03",
+  "end": "2026-01-31",
+  "capital": 30000000.0,
+  "days": 130,
+  "btc_start": 101743,
+  "btc_end": 162000,
+  "hold_dd": 7.3
+ },
+ {
+  "final": 42414689.78,
+  "ret_pct": 41.38,
+  "hold_pct": 59.22,
+  "edge_pct": -17.84,
+  "trades": 1,
+  "max_dd_pct": 5.3,
+  "log": [
+   [
+    "2025-09-03",
+    "SELL",
+    101743,
+    9000000.0,
+    "init: 30% reserve"
+   ]
+  ],
+  "test": "T2",
+  "method": 2,
+  "strategy": "dip_ladder_70_30",
+  "start": "2025-09-03",
+  "end": "2026-01-31",
+  "capital": 30000000.0,
+  "days": 130,
+  "btc_start": 101743,
+  "btc_end": 162000,
+  "hold_dd": 7.3
+ },
+ {
+  "final": 41780475.16,
+  "ret_pct": 39.27,
+  "hold_pct": 59.22,
+  "edge_pct": -19.96,
+  "trades": 5,
+  "max_dd_pct": 5.1,
+  "log": [
+   [
+    "2025-09-03",
+    "SELL",
+    101743,
+    9000000.0,
+    "init: 70/30"
+   ],
+   [
+    "2025-10-08",
+    "SELL",
+    115492,
+    867098.0,
+    "rebalance 70/30"
+   ],
+   [
+    "2025-11-12",
+    "BUY",
+    113476,
+    118774.0,
+    "rebalance 70/30"
+   ],
+   [
+    "2025-12-17",
+    "SELL",
+    132158,
+    1120486.88,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-01-21",
+    "SELL",
+    141048,
+    512585.28,
+    "rebalance 70/30"
+   ]
+  ],
+  "test": "T2",
+  "method": 3,
+  "strategy": "rebalance_70_30",
+  "start": "2025-09-03",
+  "end": "2026-01-31",
+  "capital": 30000000.0,
+  "days": 130,
+  "btc_start": 101743,
+  "btc_end": 162000,
+  "hold_dd": 7.3
+ },
+ {
+  "final": 43306810.48,
+  "ret_pct": 44.36,
+  "hold_pct": 59.22,
+  "edge_pct": -14.87,
+  "trades": 1,
+  "max_dd_pct": 5.6,
+  "log": [
+   [
+    "2025-09-03",
+    "SELL",
+    101743,
+    7500000.0,
+    "init: 25% reserve"
+   ]
+  ],
+  "test": "T2",
+  "method": 4,
+  "strategy": "combo_50_25_25",
+  "start": "2025-09-03",
+  "end": "2026-01-31",
+  "capital": 30000000.0,
+  "days": 130,
+  "btc_start": 101743,
+  "btc_end": 162000,
+  "hold_dd": 7.3
+ },
+ {
+  "final": 69009454.61,
+  "ret_pct": 38.02,
+  "hold_pct": 38.02,
+  "edge_pct": 0.0,
+  "trades": 0,
+  "max_dd_pct": 16.1,
+  "log": [],
+  "test": "T3",
+  "method": 1,
+  "strategy": "core60_trend40_MA200",
+  "start": "2025-10-01",
+  "end": "2026-04-01",
+  "capital": 50000000.0,
+  "days": 152,
+  "btc_start": 114230,
+  "btc_end": 157659,
+  "hold_dd": 16.1
+ },
+ {
+  "final": 63458901.74,
+  "ret_pct": 26.92,
+  "hold_pct": 38.02,
+  "edge_pct": -11.1,
+  "trades": 2,
+  "max_dd_pct": 12.9,
+  "log": [
+   [
+    "2025-10-01",
+    "SELL",
+    114230,
+    15000000.0,
+    "init: 30% reserve"
+   ],
+   [
+    "2026-03-07",
+    "BUY",
+    151500,
+    4987500.0,
+    "dip -10% from 169156"
+   ]
+  ],
+  "test": "T3",
+  "method": 2,
+  "strategy": "dip_ladder_70_30",
+  "start": "2025-10-01",
+  "end": "2026-04-01",
+  "capital": 50000000.0,
+  "days": 152,
+  "btc_start": 114230,
+  "btc_end": 157659,
+  "hold_dd": 16.1
+ },
+ {
+  "final": 63013527.6,
+  "ret_pct": 26.03,
+  "hold_pct": 38.02,
+  "edge_pct": -11.99,
+  "trades": 6,
+  "max_dd_pct": 11.3,
+  "log": [
+   [
+    "2025-10-01",
+    "SELL",
+    114230,
+    15000000.0,
+    "init: 70/30"
+   ],
+   [
+    "2025-11-05",
+    "BUY",
+    108298,
+    519018.32,
+    "rebalance 70/30"
+   ],
+   [
+    "2025-12-10",
+    "SELL",
+    125499,
+    1605392.32,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-01-14",
+    "SELL",
+    141676,
+    1450915.35,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-02-18",
+    "SELL",
+    164793,
+    2000865.53,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-03-25",
+    "BUY",
+    155150,
+    794953.48,
+    "rebalance 70/30"
+   ]
+  ],
+  "test": "T3",
+  "method": 3,
+  "strategy": "rebalance_70_30",
+  "start": "2025-10-01",
+  "end": "2026-04-01",
+  "capital": 50000000.0,
+  "days": 152,
+  "btc_start": 114230,
+  "btc_end": 157659,
+  "hold_dd": 16.1
+ },
+ {
+  "final": 64383993.88,
+  "ret_pct": 28.77,
+  "hold_pct": 38.02,
+  "edge_pct": -9.25,
+  "trades": 2,
+  "max_dd_pct": 13.5,
+  "log": [
+   [
+    "2025-10-01",
+    "SELL",
+    114230,
+    12500000.0,
+    "init: 25% reserve"
+   ],
+   [
+    "2026-03-07",
+    "BUY",
+    151500,
+    4156250.0,
+    "dip -10% from 169156"
+   ]
+  ],
+  "test": "T3",
+  "method": 4,
+  "strategy": "combo_50_25_25",
+  "start": "2025-10-01",
+  "end": "2026-04-01",
+  "capital": 50000000.0,
+  "days": 152,
+  "btc_start": 114230,
+  "btc_end": 157659,
+  "hold_dd": 16.1
+ },
+ {
+  "final": 129616467.3,
+  "ret_pct": 29.62,
+  "hold_pct": 29.62,
+  "edge_pct": 0.0,
+  "trades": 0,
+  "max_dd_pct": 16.1,
+  "log": [],
+  "test": "T4",
+  "method": 1,
+  "strategy": "core60_trend40_MA200",
+  "start": "2026-01-01",
+  "end": "2026-07-01",
+  "capital": 100000000.0,
+  "days": 156,
+  "btc_start": 135347,
+  "btc_end": 175432,
+  "hold_dd": 16.1
+ },
+ {
+  "final": 123477807.91,
+  "ret_pct": 23.48,
+  "hold_pct": 29.62,
+  "edge_pct": -6.14,
+  "trades": 4,
+  "max_dd_pct": 12.5,
+  "log": [
+   [
+    "2026-01-01",
+    "SELL",
+    135347,
+    30000000.0,
+    "init: 30% reserve"
+   ],
+   [
+    "2026-03-07",
+    "BUY",
+    151500,
+    9975000.0,
+    "dip -10% from 169156"
+   ],
+   [
+    "2026-04-29",
+    "SELL",
+    176546,
+    10290268.4,
+    "back to high: refill reserve"
+   ],
+   [
+    "2026-06-15",
+    "BUY",
+    159003,
+    12282695.83,
+    "dip -10% from 182101"
+   ]
+  ],
+  "test": "T4",
+  "method": 2,
+  "strategy": "dip_ladder_70_30",
+  "start": "2026-01-01",
+  "end": "2026-07-01",
+  "capital": 100000000.0,
+  "days": 156,
+  "btc_start": 135347,
+  "btc_end": 175432,
+  "hold_dd": 16.1
+ },
+ {
+  "final": 120881926.53,
+  "ret_pct": 20.88,
+  "hold_pct": 29.62,
+  "edge_pct": -8.73,
+  "trades": 6,
+  "max_dd_pct": 11.3,
+  "log": [
+   [
+    "2026-01-01",
+    "SELL",
+    135347,
+    30000000.0,
+    "init: 70/30"
+   ],
+   [
+    "2026-02-05",
+    "SELL",
+    164296,
+    4544132.62,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-03-12",
+    "BUY",
+    143534,
+    3041140.21,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-04-16",
+    "SELL",
+    152650,
+    1394287.35,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-05-21",
+    "SELL",
+    177594,
+    3755501.92,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-06-25",
+    "BUY",
+    168268,
+    1337449.38,
+    "rebalance 70/30"
+   ]
+  ],
+  "test": "T4",
+  "method": 3,
+  "strategy": "rebalance_70_30",
+  "start": "2026-01-01",
+  "end": "2026-07-01",
+  "capital": 100000000.0,
+  "days": 156,
+  "btc_start": 135347,
+  "btc_end": 175432,
+  "hold_dd": 16.1
+ },
+ {
+  "final": 124515670.5,
+  "ret_pct": 24.52,
+  "hold_pct": 29.62,
+  "edge_pct": -5.1,
+  "trades": 4,
+  "max_dd_pct": 13.1,
+  "log": [
+   [
+    "2026-01-01",
+    "SELL",
+    135347,
+    25000000.0,
+    "init: 25% reserve"
+   ],
+   [
+    "2026-03-07",
+    "BUY",
+    151500,
+    8312500.0,
+    "dip -10% from 169156"
+   ],
+   [
+    "2026-04-29",
+    "SELL",
+    176546,
+    9662506.79,
+    "back to high: refill reserve"
+   ],
+   [
+    "2026-06-15",
+    "BUY",
+    159003,
+    10341083.6,
+    "dip -10% from 182101"
+   ]
+  ],
+  "test": "T4",
+  "method": 4,
+  "strategy": "combo_50_25_25",
+  "start": "2026-01-01",
+  "end": "2026-07-01",
+  "capital": 100000000.0,
+  "days": 156,
+  "btc_start": 135347,
+  "btc_end": 175432,
+  "hold_dd": 16.1
+ },
+ {
+  "final": 34700586.92,
+  "ret_pct": 189.17,
+  "hold_pct": 189.17,
+  "edge_pct": 0.0,
+  "trades": 0,
+  "max_dd_pct": 16.1,
+  "log": [],
+  "test": "T5",
+  "method": 1,
+  "strategy": "core60_trend40_MA200",
+  "start": "2025-08-05",
+  "end": "2026-11-16",
+  "capital": 12000000.0,
+  "days": 403,
+  "btc_start": 93199,
+  "btc_end": 269505,
+  "hold_dd": 16.1
+ },
+ {
+  "final": 28425415.17,
+  "ret_pct": 136.88,
+  "hold_pct": 189.17,
+  "edge_pct": -52.29,
+  "trades": 5,
+  "max_dd_pct": 13.4,
+  "log": [
+   [
+    "2025-08-05",
+    "SELL",
+    93199,
+    3600000.0,
+    "init: 30% reserve"
+   ],
+   [
+    "2026-03-07",
+    "BUY",
+    151500,
+    1197000.0,
+    "dip -10% from 169156"
+   ],
+   [
+    "2026-04-29",
+    "SELL",
+    176546,
+    1730344.3,
+    "back to high: refill reserve"
+   ],
+   [
+    "2026-06-15",
+    "BUY",
+    159003,
+    1969311.71,
+    "dip -10% from 182101"
+   ],
+   [
+    "2026-07-15",
+    "SELL",
+    187652,
+    1887108.74,
+    "back to high: refill reserve"
+   ]
+  ],
+  "test": "T5",
+  "method": 2,
+  "strategy": "dip_ladder_70_30",
+  "start": "2025-08-05",
+  "end": "2026-11-16",
+  "capital": 12000000.0,
+  "days": 403,
+  "btc_start": 93199,
+  "btc_end": 269505,
+  "hold_dd": 16.1
+ },
+ {
+  "final": 25772677.95,
+  "ret_pct": 114.77,
+  "hold_pct": 189.17,
+  "edge_pct": -74.4,
+  "trades": 14,
+  "max_dd_pct": 11.5,
+  "log": [
+   [
+    "2025-08-05",
+    "SELL",
+    93199,
+    3600000.0,
+    "init: 70/30"
+   ],
+   [
+    "2025-09-09",
+    "SELL",
+    98517,
+    150092.96,
+    "rebalance 70/30"
+   ],
+   [
+    "2025-10-14",
+    "SELL",
+    108814,
+    273976.07,
+    "rebalance 70/30"
+   ],
+   [
+    "2025-11-18",
+    "SELL",
+    111882,
+    79715.19,
+    "rebalance 70/30"
+   ],
+   [
+    "2025-12-23",
+    "SELL",
+    133957,
+    565541.18,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-01-27",
+    "SELL",
+    151915,
+    438199.06,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-03-03",
+    "SELL",
+    160900,
+    211742.43,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-04-07",
+    "BUY",
+    158645,
+    51688.54,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-05-12",
+    "SELL",
+    180974,
+    517627.15,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-06-16",
+    "BUY",
+    154492,
+    590318.06,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-07-21",
+    "SELL",
+    189611,
+    823763.06,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-08-25",
+    "SELL",
+    198400,
+    196255.01,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-09-29",
+    "SELL",
+    255478,
+    1248573.05,
+    "rebalance 70/30"
+   ],
+   [
+    "2026-11-03",
+    "SELL",
+    270799,
+    314774.43,
+    "rebalance 70/30"
+   ]
+  ],
+  "test": "T5",
+  "method": 3,
+  "strategy": "rebalance_70_30",
+  "start": "2025-08-05",
+  "end": "2026-11-16",
+  "capital": 12000000.0,
+  "days": 403,
+  "btc_start": 93199,
+  "btc_end": 269505,
+  "hold_dd": 16.1
+ },
+ {
+  "final": 29470425.97,
+  "ret_pct": 145.59,
+  "hold_pct": 189.17,
+  "edge_pct": -43.58,
+  "trades": 5,
+  "max_dd_pct": 13.9,
+  "log": [
+   [
+    "2025-08-05",
+    "SELL",
+    93199,
+    3000000.0,
+    "init: 25% reserve"
+   ],
+   [
+    "2026-03-07",
+    "BUY",
+    151500,
+    997500.0,
+    "dip -10% from 169156"
+   ],
+   [
+    "2026-04-29",
+    "SELL",
+    176546,
+    1159500.81,
+    "back to high: refill reserve"
+   ],
+   [
+    "2026-06-15",
+    "BUY",
+    159003,
+    1683351.54,
+    "dip -10% from 182101"
+   ],
+   [
+    "2026-07-15",
+    "SELL",
+    187652,
+    1981689.48,
+    "back to high: refill reserve"
+   ]
+  ],
+  "test": "T5",
+  "method": 4,
+  "strategy": "combo_50_25_25",
+  "start": "2025-08-05",
+  "end": "2026-11-16",
+  "capital": 12000000.0,
+  "days": 403,
+  "btc_start": 93199,
+  "btc_end": 269505,
+  "hold_dd": 16.1
+ }
+]
